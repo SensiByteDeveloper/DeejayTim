@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /prijsopgaven/
 
 Sitemap: https://deejaytim.nl/sitemap.xml

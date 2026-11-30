@@ -331,13 +331,17 @@ export async function renderServicePage() {
     <div class="container">
       <h2>${escapeHtml(faqTitle)}</h2>
       ${faqItems.length ? faqItems.map((item) => `
-        <details class="faq-item">
+        <details class="faq-item"${item.id ? ` id="faq-${escapeHtml(item.id)}"` : ''}>
           <summary>${escapeHtml(item.q)}</summary>
           <p>${escapeHtml(item.a || '')}</p>
         </details>
       `).join('') : faqFallback}
     </div>
   `);
+  try {
+    const { openFaqFromHash } = await import('/js/renderFaq.js');
+    openFaqFromHash();
+  } catch (_) {}
 
   try {
     const data = await loadJSON('/data/testimonials.json');

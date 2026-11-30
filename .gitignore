@@ -1,3 +1,12 @@
 .DS_Store
-.DS_Store
-.DS_Store
+
+# Persoonlijke prijsopgaven: klantgegevens en gegenereerde documenten
+# blijven lokaal en horen niet in git of op de website.
+prijsopgaven/klanten/*
+!prijsopgaven/klanten/LEESMIJ.txt
+prijsopgaven/uitvoer/*
+!prijsopgaven/uitvoer/LEESMIJ.txt
+prijsopgaven/test-uitvoer/
+prijsopgaven/node_modules/
+prijsopgaven/.venv/
+

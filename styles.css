@@ -3932,6 +3932,35 @@ main[data-service] .section-intro { color: var(--text-dim); margin-bottom: 1rem;
   left: 0;
   color: var(--accent-gold);
 }
+.dj-setup-kicker {
+  font-family: var(--font-accent);
+  font-size: var(--text-body-lg);
+  color: var(--text-dim);
+  margin: 0.25rem 0 0;
+}
+.ingehuurde-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: 2rem;
+  align-items: start;
+  margin-top: 1.25rem;
+}
+.ingehuurde-figuur { margin: 0; }
+.ingehuurde-figuur img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+.ingehuurde-figuur figcaption {
+  margin-top: 0.75rem;
+  color: var(--text-dim);
+  font-size: var(--text-body-sm);
+  line-height: 1.5;
+}
+@media (max-width: 800px) {
+  .ingehuurde-layout { grid-template-columns: 1fr; }
+}
 
 /* ===== Fotos feesten – professionele galerij ===== */
 .fotos-feesten-page { padding-bottom: 2rem; }

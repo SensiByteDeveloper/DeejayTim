@@ -21,6 +21,29 @@ function escapeHtml(str) {
   return div.innerHTML;
 }
 
+function faqRich(str) {
+  const escaped = escapeHtml(str);
+  return escaped.replace(
+    /\[([^\]]+)\]\((\/[^)\s]+|https:\/\/deejaytim\.nl[^)\s]*)\)/g,
+    '<a href="$2">$1</a>'
+  );
+}
+
+function faqBody(str) {
+  return String(str)
+    .split(/\n\n+/)
+    .filter((deel) => deel.trim())
+    .map((deel) => `<p>${faqRich(deel.trim())}</p>`)
+    .join('');
+}
+
+function faqPlain(str) {
+  return String(str)
+    .replace(/\[([^\]]+)\]\(([^)]+)\)/g, '$1')
+    .replace(/\n+/g, ' ')
+    .trim();
+}
+
 let _faq = null;
 
 export async function loadFaq() {
@@ -35,9 +58,10 @@ export function getFaqItems(faqData, pageKey, extraItems, lang, pricing) {
   const ip = (s) => interpolatePrices(s, pricing, lang);
   const ids = (faqData?.pages?.[pageKey] || []).filter((id) => handsUpEnabled() || id !== 'handsUp');
   const fromCentral = ids
-    .map((id) => faqData.items?.[id])
-    .filter(Boolean)
-    .map((item) => ({
+    .map((id) => ({ id, item: faqData.items?.[id] }))
+    .filter((row) => row.item)
+    .map(({ id, item }) => ({
+      id,
       q: ip(pickLang(item.q, lang)),
       a: ip(pickLang(item.a, lang))
     }));
@@ -60,9 +84,9 @@ export function renderFaqHtml(items, title) {
     ${items
       .map(
         (item) => `
-      <details class="faq-item">
+      <details class="faq-item"${item.id ? ` id="faq-${escapeHtml(item.id)}"` : ''}>
         <summary>${escapeHtml(item.q)}</summary>
-        <p>${escapeHtml(item.a)}</p>
+        ${faqBody(item.a)}
       </details>`
       )
       .join('')}
@@ -82,7 +106,7 @@ export function injectFaqJsonLd(items, attr = 'data-faq-jsonld') {
     mainEntity: items.map((item) => ({
       '@type': 'Question',
       name: item.q,
-      acceptedAnswer: { '@type': 'Answer', text: item.a }
+      acceptedAnswer: { '@type': 'Answer', text: faqPlain(item.a) }
     }))
   });
   document.head.appendChild(script);
@@ -124,7 +148,17 @@ export async function renderFaqPage(pageKey, extraItems) {
   });
 
   injectFaqJsonLd(items);
+  openFaqFromHash();
   return items;
+}
+
+export function openFaqFromHash() {
+  const id = (location.hash || '').replace(/^#/, '');
+  if (!id) return;
+  const el = document.getElementById(id);
+  if (el?.tagName !== 'DETAILS') return;
+  el.open = true;
+  el.scrollIntoView({ block: 'start' });
 }
 
 export async function initFaqFromDom() {

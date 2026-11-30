@@ -26,8 +26,8 @@
         "en": "What's included in All-in from {allIn}?"
       },
       "a": {
-        "nl": "All-in is DJ Tim plus de standaard techniek: geluidsinstallatie, dansvloerverlichting, DJ-booth en een microfoon. Gebaseerd op 4 uur, verzoeknummers mogelijk. Standaard geschikt tot circa 100 gasten. Grotere of afwijkende producties stemmen we af.",
-        "en": "All-in is DJ Tim plus the standard setup: sound system, dance floor lighting, DJ booth and a microphone. Based on 4 hours, song requests possible. The standard setup suits around 100 guests. Larger or different productions we discuss in advance."
+        "nl": "All-in is DJ Tim plus de standaard techniek: geluidsinstallatie, dansvloerverlichting, DJ-booth en een microfoon. Gebaseerd op 4 uur, verzoeknummers mogelijk. Mijn eigen set is geschikt tot circa 100 gasten. De ingehuurde basisopstelling is geschikt tot circa 50 personen en kan tegen meerprijs worden uitgebreid.",
+        "en": "All-in is DJ Tim plus the standard setup: sound system, dance floor lighting, DJ booth and a microphone. Based on 4 hours, song requests possible. My own setup suits around 100 guests. The hired base setup suits around 50 people and can be expanded at extra cost."
       }
     },
     "watZitInWedding": {
@@ -96,8 +96,8 @@
         "en": "How many guests does the standard All-in setup suit?"
       },
       "a": {
-        "nl": "De standaard All-in oplossing is geschikt tot circa 100 gasten. Voor grotere feesten of een afwijkende ruimte stemmen we extra geluid of licht af.",
-        "en": "The standard All-in setup suits around 100 guests. For larger parties or an unusual room we arrange extra sound or lighting."
+        "nl": "Mijn eigen set is geschikt tot circa 100 personen. De ingehuurde basisopstelling is geschikt tot circa 50 personen en kan tegen meerprijs worden uitgebreid. We stemmen de opstelling af op het aantal gasten, de locatie en de wensen.",
+        "en": "My own setup suits around 100 people. The hired base setup suits around 50 people and can be expanded at extra cost. We match the setup to the number of guests, the venue and the wishes."
       }
     },
     "locatieTechniek": {
@@ -230,14 +230,54 @@
         "en": "We plan a consultation: programme, music wishes, do-not-play, first dance and special moments. Where possible I also align with the venue. No locked-in standard playlist, but a clear base I build on live."
       }
     },
+    "djGarantie": {
+      "q": {
+        "nl": "Hoe werkt de DJ-garantie?",
+        "en": "How does the DJ guarantee work?"
+      },
+      "a": {
+        "nl": "Jullie boeken rechtstreeks bij mij. Ik verzorg persoonlijk de voorbereiding en ben uiteraard zelf de beoogde DJ voor jullie feest.\n\nBij gebruik van de DJ-garantie wordt de licht- en geluidstechniek vooraf gereserveerd bij een professionele verhuurpartner.\n\nMocht ik door ziekte of overmacht onverhoopt niet zelf kunnen optreden, dan regel ik via een van de twee professionele DJ-boekingskantoren waarbij ik ben aangesloten een passende vervangende DJ.\n\nAlle muziekvoorkeuren, bijzondere momenten en gemaakte afspraken worden vooraf vastgelegd in een persoonlijk dossier. Dit dossier wordt bij eventuele vervanging overgedragen aan de vervangende DJ.\n\nVoor de DJ-garantie zelf reken ik geen meerprijs.\n\nPersoonlijke extra's, zoals mijn rookmachine en bellenblaasmachine, kunnen bij vervanging niet worden gegarandeerd.",
+        "en": "You book directly with me. I personally handle the preparation and I am of course the intended DJ for your party.\n\nWhen you use the DJ guarantee, the lighting and sound are reserved in advance with a professional rental partner.\n\nIf illness or circumstances beyond my control mean I cannot play myself, I arrange a suitable replacement DJ through one of the two professional DJ booking agencies I am affiliated with.\n\nAll music preferences, special moments and agreements are recorded in advance in a personal file. If a replacement is needed, that file is handed over to the replacement DJ.\n\nI do not charge extra for the DJ guarantee itself.\n\nPersonal extras, such as my smoke machine and bubble machine, cannot be guaranteed if someone else plays."
+      }
+    },
+    "waaromIngehuurdeTechniek": {
+      "q": {
+        "nl": "Waarom is ingehuurde techniek nodig bij de DJ-garantie?",
+        "en": "Why is hired equipment needed for the DJ guarantee?"
+      },
+      "a": {
+        "nl": "Door de licht- en geluidstechniek onafhankelijk van mijn persoonlijke beschikbaarheid te reserveren, kan de technische opstelling ook worden verzorgd wanneer ik door ziekte of overmacht niet aanwezig kan zijn.\n\nEen eventuele vervangende DJ kan hierdoor gebruikmaken van de vooraf gereserveerde installatie.\n\nDe ingehuurde basisset is inbegrepen in de afgesproken pakketprijs. Indien een grotere installatie of aanvullende techniek nodig is, bespreken we de mogelijkheden en eventuele meerprijs vooraf.\n\n[Bekijk de ingehuurde DJ-set](/dj-set-up.html#ingehuurde-set)",
+        "en": "By reserving the lighting and sound independently of my own availability, the technical setup can still be provided if illness or circumstances beyond my control mean I cannot be there.\n\nA replacement DJ can then use the installation that was reserved in advance.\n\nThe hired base setup is included in the agreed package price. If a larger installation or extra equipment is needed, we discuss the options and any extra cost in advance.\n\n[View the hired DJ setup](/dj-set-up.html#ingehuurde-set)"
+      }
+    },
+    "welkeInstallatie": {
+      "q": {
+        "nl": "Welke licht- en geluidsinstallatie wordt gebruikt?",
+        "en": "Which lighting and sound system is used?"
+      },
+      "a": {
+        "nl": "Afhankelijk van het aantal gasten, de locatie en jullie wensen maak ik gebruik van mijn eigen DJ-set of professionele ingehuurde techniek.\n\nMijn eigen set is geschikt voor circa 100 personen. De ingehuurde basisopstelling is geschikt voor circa 50 personen en kan tegen meerprijs worden uitgebreid.\n\nWe stemmen vooraf af welke opstelling het beste past bij jullie feest.\n\n[Bekijk de DJ-opstellingen](/dj-set-up.html)",
+        "en": "Depending on the number of guests, the venue and your wishes, I use my own DJ setup or professional hired equipment.\n\nMy own setup suits around 100 people. The hired base setup suits around 50 people and can be expanded at extra cost.\n\nWe agree in advance which setup fits your party best.\n\n[View the DJ setups](/dj-set-up.html)"
+      }
+    },
+    "rookEnBellen": {
+      "q": {
+        "nl": "Zijn een rookmachine en bellenblaasmachine inbegrepen?",
+        "en": "Are a smoke machine and a bubble machine included?"
+      },
+      "a": {
+        "nl": "Bij mijn eigen optreden kan ik deze persoonlijke extra's zonder meerprijs meenemen.\n\nHet gebruik is afhankelijk van de toestemming van de locatie en de omstandigheden.\n\nVoor de bellenblaasmachine gebruik ik professionele, vlekvrije vloeistof. Omdat de vloer desondanks glad kan worden, gebruik ik deze uitsluitend op een geschikte ondergrond en niet op tegelvloeren.\n\nBij eventuele vervanging door een andere DJ kunnen deze persoonlijke extra's niet worden gegarandeerd.",
+        "en": "When I play myself, I can bring these personal extras at no extra charge.\n\nWhether I use them depends on the venue's permission and the circumstances.\n\nFor the bubble machine I use professional, stain-free fluid. The floor can still become slippery, so I only use it on a suitable surface and not on tile floors.\n\nIf another DJ has to take over, these personal extras cannot be guaranteed."
+      }
+    },
     "uitvalBackup": {
       "q": {
         "nl": "Wat gebeurt er als je onverwacht niet kunt draaien?",
         "en": "What happens if you unexpectedly cannot play?"
       },
       "a": {
-        "nl": "Bij onverwachte uitval kan ik voor iedere boeking – DJ Only, All-in of Bruiloft – mijn vertrouwde DJ-netwerk inzetten om een passende vervanger te zoeken. Vooraf vastgelegde muziekwensen en belangrijke momenten kunnen dan worden overgedragen. Dat is een back-upmogelijkheid, geen absolute belofte dat onder alle omstandigheden altijd iemand aanwezig is.",
-        "en": "If I unexpectedly cannot play, I can use my trusted DJ network for any booking – DJ Only, All-in or Wedding – to look for a suitable replacement. Agreed music wishes and key moments can then be handed over. That is a backup option, not an absolute promise that someone will be there in every possible situation."
+        "nl": "Bij de DJ-garantie regel ik bij ziekte of overmacht een vervangende DJ via een van de twee professionele DJ-boekingskantoren waarbij ik ben aangesloten. Het dossier met de afspraken gaat mee. Daarvoor is ingehuurde techniek nodig, zodat de vervanger de gereserveerde installatie kan gebruiken. Voor de garantie zelf reken ik geen meerprijs.",
+        "en": "With the DJ guarantee, if illness or circumstances beyond my control keep me from playing, I arrange a replacement DJ through one of the two professional DJ booking agencies I am affiliated with. The file with the agreements goes with them. That requires hired equipment, so the replacement can use the reserved installation. I do not charge extra for the guarantee itself."
       }
     },
     "verschillendeLeeftijden": {
@@ -306,8 +346,8 @@
         "en": "Do you also work with other parties for lighting and sound?"
       },
       "a": {
-        "nl": "Ja. Afhankelijk van de locatie en de boeking gebruik ik mijn eigen materiaal of huur ik professionele licht- en geluidstechniek in. Als ik techniek inhuur, stem ik de levering en opbouw waar nodig af met de locatie. De apparatuur kan dan bijvoorbeeld vooraf worden geplaatst en na het feest of de volgende dag weer worden opgehaald. Voor jou blijft het eenvoudig: bij een All-in of Bruiloft DJ-pakket zorg ik dat de afgesproken techniek geregeld is.",
-        "en": "Yes. Depending on the venue and the booking I use my own equipment or I hire professional lighting and sound. If I hire equipment, I coordinate delivery and setup with the venue where needed. The equipment can then for example be placed in advance and collected after the party or the next day. For you it stays simple: with an All-in or Wedding DJ package I make sure the agreed equipment is arranged."
+        "nl": "Ja. Afhankelijk van de locatie en de boeking gebruik ik mijn eigen materiaal of huur ik professionele licht- en geluidstechniek in. De ingehuurde basisset is inbegrepen in de afgesproken pakketprijs. Uitbreidingen kunnen tegen meerprijs. Als ik techniek inhuur, stem ik de levering en opbouw waar nodig af met de locatie. Voor jou blijft het eenvoudig: bij een All-in of Bruiloft DJ-pakket zorg ik dat de afgesproken techniek geregeld is.",
+        "en": "Yes. Depending on the venue and the booking I use my own equipment or I hire professional lighting and sound. The hired base setup is included in the agreed package price. Expansions can be offered at extra cost. If I hire equipment, I coordinate delivery and setup with the venue where needed. For you it stays simple: with an All-in or Wedding DJ package I make sure the agreed equipment is arranged."
       }
     },
     "hoeLangVanTevoren": {
@@ -376,8 +416,8 @@
         "en": "What's the difference between DJ Only and All-in?"
       },
       "a": {
-        "nl": "DJ Only is alleen ik, op locaties met passende techniek. All-in is DJ plus standaard geluid, licht, booth en microfoon. Bruiloft DJ is All-in plus uitgebreidere persoonlijke voorbereiding, openingsdans en afstemming van bijzondere momenten. Een back-up DJ via mijn netwerk is bij alle drie de pakketten mogelijk.",
-        "en": "DJ Only is just me, at venues with suitable equipment. All-in is DJ plus standard sound, lighting, booth and microphone. Wedding DJ is All-in plus more personal preparation, first dance and planning of key moments. A backup DJ via my network is possible with all three packages."
+        "nl": "DJ Only is alleen ik, op locaties met passende techniek. All-in is DJ plus standaard geluid, licht, booth en microfoon. Bruiloft DJ is All-in plus uitgebreidere persoonlijke voorbereiding, openingsdans en afstemming van bijzondere momenten. De DJ-garantie, met een vervangende DJ via mijn netwerk, is zonder meerprijs mogelijk in combinatie met ingehuurde techniek.",
+        "en": "DJ Only is just me, at venues with suitable equipment. All-in is DJ plus standard sound, lighting, booth and microphone. Wedding DJ is All-in plus more personal preparation, first dance and planning of key moments. The DJ guarantee, with a replacement DJ via my network, is available at no extra charge in combination with hired equipment."
       }
     },
     "factuur": {
@@ -420,6 +460,10 @@
       "gebruikMicrofoon",
       "handsUp",
       "rechtstreeksBoeken",
+      "djGarantie",
+      "waaromIngehuurdeTechniek",
+      "welkeInstallatie",
+      "rookEnBellen",
       "uitvalBackup",
       "hoeReserveren",
       "contactWhatsapp"
@@ -438,6 +482,8 @@
       "hoeveelGasten",
       "locatieTechniek",
       "anderePartijenLichtGeluid",
+      "welkeInstallatie",
+      "waaromIngehuurdeTechniek",
       "hoeLangVanTevoren",
       "extraGeluidLicht",
       "microfoon",
@@ -446,6 +492,7 @@
       "handsUp",
       "hoeveelUurNodig",
       "hoeReserveren",
+      "djGarantie",
       "kostBruiloftDj",
       "openingsdans"
     ],
@@ -461,6 +508,10 @@
       "anderePartijenLichtGeluid",
       "hoeLangVanTevoren",
       "rechtstreeksBoeken",
+      "djGarantie",
+      "waaromIngehuurdeTechniek",
+      "welkeInstallatie",
+      "rookEnBellen",
       "uitvalBackup",
       "ceremoniemeester",
       "verschillendeLeeftijden",
