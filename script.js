@@ -34,6 +34,15 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     };
     requestAnimationFrame(() => requestAnimationFrame(scrollAfterLoad));
+    let userScrolled = false;
+    const markUserScroll = () => { userScrolled = true; };
+    ['wheel', 'touchstart', 'keydown'].forEach((type) => window.addEventListener(type, markUserScroll, { once: true, passive: true }));
+    const correctAfterLayout = () => {
+      if (!userScrolled) scrollToHash(hash, 'instant');
+    };
+    window.addEventListener('load', () => {
+      (document.fonts?.ready || Promise.resolve()).then(() => requestAnimationFrame(correctAfterLayout));
+    }, { once: true });
   }
   initScrollEffects();
   initForm();
@@ -694,14 +703,14 @@ function initMusicPlayer() {
 // Smooth scroll – ook voor /#contact etc. (zelfde pagina met hash)
 const SCROLL_OFFSET = 80; // ruimte voor vaste header
 
-function scrollToHash(hash) {
+function scrollToHash(hash, behavior = 'smooth') {
   if (!hash || hash === '#') return;
   const el = document.querySelector(hash);
   if (!el) return;
   const nav = document.querySelector('.nav');
   const offset = nav ? nav.offsetHeight : SCROLL_OFFSET;
   const top = el.getBoundingClientRect().top + window.scrollY - offset;
-  window.scrollTo({ top, behavior: 'smooth' });
+  window.scrollTo({ top, behavior });
 }
 
 function initSmoothScroll() {

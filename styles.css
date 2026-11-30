@@ -904,6 +904,13 @@ main#main-content h1:not(.hero-title):not(.hero-headline) {
   scroll-margin-top: 5rem;
 }
 
+/* Ruimte voor de vaste navigatie, die op mobiel hoger is */
+#eigen-set,
+#ingehuurde-set,
+details[id^="faq-"] {
+  scroll-margin-top: 6.5rem;
+}
+
 /* Min-height voor video's – voldoende ruimte om overlap te beperken */
 @media (min-width: 1600px) {
   .intro, .diensten, .hands-up { min-height: 1000px; }

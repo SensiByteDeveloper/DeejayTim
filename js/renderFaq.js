@@ -48,7 +48,7 @@ let _faq = null;
 
 export async function loadFaq() {
   if (_faq) return _faq;
-  const res = await fetch('/data/faq.json');
+  const res = await fetch('/data/faq.json', { cache: 'no-cache' });
   if (!res.ok) throw new Error('Failed to load faq.json');
   _faq = await res.json();
   return _faq;
